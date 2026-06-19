@@ -26,7 +26,7 @@ declare type Config = {
     github: string;
     linkedin: string;
     instagram: string;
-    dribbble: string;
+    youtube?: string;
   };
   techStacks: TechStack[];
   resume: {

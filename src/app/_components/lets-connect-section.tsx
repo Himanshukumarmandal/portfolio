@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
+import { SiYoutube } from "react-icons/si";
 import { useInView } from "react-intersection-observer";
 import MotionWrapper from "@/components/motion-wrapper";
 import SectionHeader from "@/components/section-header";
@@ -60,21 +61,6 @@ export default function LetsConnectSection() {
       onClick: () => window.open(CONFIG.socials.github, "_blank"),
     },
     {
-      initial: { y: -50, opacity: 0 },
-      animate: inView ? { y: 0, opacity: 1 } : {},
-      transition: { duration: 0.5, delay: 0.8 },
-      whileHover: { scale: 1.1, transition: { duration: 0.2 } },
-      className:
-        "hidden lg:block absolute hover:cursor-pointer bottom-14 left-36 xl:left-44 md:left-24 w-10 h-10 md:w-[168px] md:h-[168px] z-10",
-      src: ASSETS.home.letsConnect.dribbble,
-      alt: "",
-      width: 168,
-      height: 168,
-      tabIndex: 0,
-      onClick: () =>
-        window.open("https://dribbble.com/deri-kurniawan", "_blank"),
-    },
-    {
       initial: { y: 100, opacity: 0 },
       animate: inView ? { y: 0, opacity: 1 } : {},
       transition: { duration: 0.5, delay: 0 },
@@ -128,6 +114,21 @@ export default function LetsConnectSection() {
           {socialMediaLinks.map((socialMediaLink, index) => (
             <AnimatedImage key={index.toString()} {...socialMediaLink} />
           ))}
+          {/* YouTube icon — desktop only, conditionally rendered */}
+          {CONFIG.socials.youtube && (
+            <motion.div
+              initial={{ y: -50, opacity: 0 }}
+              animate={inView ? { y: 0, opacity: 1 } : {}}
+              transition={{ duration: 0.5, delay: 0.8 }}
+              whileHover={{ scale: 1.1, transition: { duration: 0.2 } }}
+              tabIndex={0}
+              aria-label="YouTube"
+              onClick={() => window.open(CONFIG.socials.youtube, "_blank")}
+              className="hidden lg:flex items-center justify-center absolute hover:cursor-pointer bottom-14 left-36 xl:left-44 md:left-24 w-[168px] h-[168px] z-10"
+            >
+              <SiYoutube className="w-24 h-24 text-red-600 drop-shadow-lg" />
+            </motion.div>
+          )}
           {/* mobile only */}
           <div className="flex flex-row flex-wrap items-center justify-center gap-3 mt-4 lg:hidden">
             {socialMediaLinks.map((socialMediaLink, index) => (
@@ -145,6 +146,24 @@ export default function LetsConnectSection() {
                 onClick={socialMediaLink.onClick}
               />
             ))}
+            {/* YouTube icon — mobile only, conditionally rendered */}
+            {CONFIG.socials.youtube && (
+              <motion.div
+                initial={{ y: 0, opacity: 0 }}
+                animate={inView ? { y: 0, opacity: 1 } : {}}
+                transition={{
+                  duration: 0.5,
+                  delay: socialMediaLinks.length * 0.2,
+                }}
+                whileHover={{ scale: 1.1, transition: { duration: 0.2 } }}
+                tabIndex={0}
+                aria-label="YouTube"
+                onClick={() => window.open(CONFIG.socials.youtube, "_blank")}
+                className="flex items-center justify-center hover:cursor-pointer size-[100px]"
+              >
+                <SiYoutube className="w-16 h-16 text-red-600 drop-shadow-lg" />
+              </motion.div>
+            )}
           </div>
         </div>
       </div>

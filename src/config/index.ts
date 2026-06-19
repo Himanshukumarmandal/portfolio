@@ -8,21 +8,21 @@ import { TECH_STACK } from "../constant/tech-stack";
 
 export const CONFIG = {
   name: {
-    first: "Deri",
-    last: "Kurniawan",
+    first: "Himanshu",
+    last: "Kumar",
   },
-  email: "hi@derikn.com",
-  role: "Full-stack Web Developer",
-  location: "Sukabumi Regency, West Java, Indonesia",
+  email: "himanshuinfo14@gmail.com",
+  role: "MERN Stack Developer | AI Enthusiast",
+  location: "Delhi, India",
   socials: {
-    github: "https://github.com/Deri-Kurniawan",
-    linkedin: "https://www.linkedin.com/in/deri-kurniawan",
-    instagram: "https://www.instagram.com/deri561",
-    dribbble: "https://dribbble.com/deri-kurniawan",
+    github: "https://github.com/Himanshukumarmandal",
+    linkedin: "https://www.linkedin.com/in/himanshu-kumar-7089ab234",
+    instagram: "https://www.instagram.com/rishav2856",
+    youtube: "https://www.youtube.com/channel/UCBUG1x1GTsMVvHHGZG0LYMg",
   },
   quotes: {
     text: "This portfolio was made with heart and soul, pouring passion and creativity into every detail to bring it to life. It&apos;s not just a portfolio, it&apos;s a labor of love.",
-    author: "Deri Kurniawan",
+    author: "Himanshu",
   },
   techStacks: [
     ...Object.values(TECH_STACK),
@@ -32,51 +32,51 @@ export const CONFIG = {
     // TECH_STACK.tailwindcss,
   ],
   resume: {
-    fileName: "Sample.pdf",
-    downloadUrl: "/files/sample.pdf",
+    fileName: "Himanshu_resume.pdf",
+    downloadUrl: "/files/Himanshu_re_new.pdf",
   },
   projects: [
     {
-      title: "Portfolio Website 1",
+      title: "Crypto Exchange Platform",
       summary:
-        "A personal portfolio website to showcase my projects and skills, built with Next.js and Tailwind CSS.",
-      image: "/projects/3d-portfolio.webp",
+        "USDT to INR exchange platform with deposit, withdrawal, KYC verification and admin approval workflow.",
+      image: "/projects/Crypto Exchange Platform.png",
       techStack: [
         TECH_STACK.reactjs,
-        TECH_STACK.nextjs,
-        TECH_STACK.tailwindcss,
-        TECH_STACK.typescript,
+        TECH_STACK.expressjs,
+        TECH_STACK.javascript,
+        TECH_STACK.nodejs,
+        TECH_STACK.mongodb,
       ],
       urls: {
-        demo: "https://3d-portfolio.derikn.com",
-        github: "https://github.com/Deri-Kurniawan/3d-portfolio",
-        figma:
-          "https://www.figma.com/design/TYBBBbA5cvBN4QU70hNxvr/3D-PORTFOLIO?node-id=307-16&t=1mhoto9IrOWXBn4O-1",
+        demo: "https://urbbn-exchange.vercel.app/",
+        github: "https://github.com/Himanshukumarmandal/urbbn-exchange",
       },
       category: "Web App",
     },
     {
-      title: "Portfolio Website 2",
+      title: "CareerCompass Consultancy",
       summary:
-        "A personal portfolio website to showcase my projects and skills, built with Next.js and Tailwind CSS.",
-      image: "/projects/3d-portfolio.webp",
+        "Admission consultancy platform for B.Ed, D.El.Ed and professional courses with lead management and admin panel.",
+      image: "/projects/CareerCompass Consultancy.png",
       techStack: [
         TECH_STACK.reactjs,
-        TECH_STACK.nextjs,
-        TECH_STACK.tailwindcss,
-        TECH_STACK.typescript,
+        TECH_STACK.javascript,
+        TECH_STACK.expressjs,
+        TECH_STACK.mongodb,
+        TECH_STACK.nodejs,
       ],
       urls: {
-        demo: "https://3d-portfolio.derikn.com",
-        github: "https://github.com/Deri-Kurniawan/3d-portfolio",
+        demo: "https://career-compass-lovat-one.vercel.app/",
+        github: "https://github.com/Himanshukumarmandal/career-compass",
       },
       category: "Web App",
     },
     {
-      title: "Portfolio Website 3",
+      title: "3D Portfolio",
       summary:
-        "A personal portfolio website to showcase my projects and skills, built with Next.js and Tailwind CSS.",
-      image: "/projects/3d-portfolio.webp",
+        "A stunning 3D-themed personal portfolio website built with Next.js, Tailwind CSS, and Framer Motion.",
+      image: "/projects/portfolio.png",
       techStack: [
         TECH_STACK.reactjs,
         TECH_STACK.nextjs,

@@ -5,7 +5,6 @@ export const ASSETS = {
     },
     letsConnect: {
       avatarBigSmile: require("@/assets/images/home/letsConnect/avatar-big-smile.webp"),
-      dribbble: require("@/assets/images/home/letsConnect/dribbble.webp"),
       github: require("@/assets/images/home/letsConnect/github.webp"),
       gmail: require("@/assets/images/home/letsConnect/gmail.webp"),
       instagram: require("@/assets/images/home/letsConnect/instagram.webp"),

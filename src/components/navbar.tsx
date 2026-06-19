@@ -153,7 +153,7 @@ const Navbar = () => {
               <a
                 href="/"
                 className="flex-1 py-4 dk-safe-x-padding"
-                download="Deri Kurniawan Resume"
+                download="Himanshu Kumar Resume"
               >
                 <div className="flex items-center justify-between">
                   <span className="text-2xl font-semibold">Resume</span>

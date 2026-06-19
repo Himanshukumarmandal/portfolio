@@ -16,7 +16,7 @@
     "type": "git",
     "url": "https://github.com/Deri-Kurniawan/3d-portfolio.git"
   },
-  "author": "Deri Kurniawan",
+  "author": "Himanshu Kumar",
   "license": "MIT",
   "scripts": {
     "dev": "next dev --turbopack",
